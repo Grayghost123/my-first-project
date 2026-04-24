@@ -1,1 +1,7 @@
 node_modules
+dist
+.env
+uploads
+backups
+data.json
+npm-debug.log*

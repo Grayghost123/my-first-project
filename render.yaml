@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: maureen-case-management
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: APP_DATA_DIR
+        value: /opt/render/project/src/storage
+    disk:
+      name: app-storage
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1

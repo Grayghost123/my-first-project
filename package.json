@@ -1,0 +1,31 @@
+{
+  "name": "my-first-project",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "vite --host 0.0.0.0",
+    "dev:backend": "node server.js",
+    "dev:full": "npm run dev",
+    "build": "vite build",
+    "start": "node server.js",
+    "preview": "vite preview --host 0.0.0.0",
+    "kill:servers": "kill-servers.bat",
+    "start:safe": "start-servers.bat",
+    "check:ports": "check-ports.bat",
+    "status": "check-status.bat"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.14.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.0",
+    "vite": "^5.4.0"
+  }
+}
